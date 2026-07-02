@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FORMAX FOREX</title>
+
+<style>
+   *{
+     margin:0;
+     padding:0;
+     box-sizing:border-box;
+     font-family:Segoe UI,Arial,sans-serif;
+   }
+   body{
+     background: #0f172a;
+     overflow:hidden;
+   }
+   #loader{
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      background: radial-gradient(circle at center,#0f172a,#000);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      z-index:99999;
+      overflow:hidden;
+      transition:1s;
+   }
+   .logo{
+      text-align:center;
+      position:relative;
+      z-index:10;
+   }
+   .square{
+      width:140px;
+      height:0px;
+      margin:auto;
+      border-radius:25px;
+      color:white;
+      background:none;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:200px;
+      opacity: 0;
+      font-weight:bold;
+      animation:zoom 5s ease;
+   }
+   .logo p{
+      font-size:60px;
+      letter-spacing: 10px;
+      color:#fff;
+      opacity:0;
+      animation:fadeUp 2s forwards;
+      animation-delay:4s;
+   }
+   #app{
+      display:none;
+      height:100vh;
+      justify-content:center;
+      align-items:center;
+      background: radial-gradient(circle at center,#0f172a,#000);
+      color:white;
+      font-size:35px;
+   }
+   @keyframes zoom{
+      0%{
+      scale: .2;
+      opacity:0;
+      }
+      50%{
+      scale: 1;
+      opacity:1;
+      }
+      100%{
+         opacity:0;
+      }
+   }
+   @keyframes fadeUp{
+      from{
+         opacity:0;
+         transform:translateY(20px);
+      }
+      to{
+         opacity:1;
+         transform:translateY(0);
+      }
+   }
+   @keyframes sweep{
+      100%{
+         left:140%;
+      }
+   }
+
+</style>
+
+</head>
+<body>
+
+<div id="loader">
+   <div class="logo">
+      <div class="square">BjSquare</div>
+      <p>Developer By BHAVESH JAIN</p>
+   </div>
+</div>
+<div id="app">
+   <div>
+      <h1>FORMAX FOREX SOFTWARE</h1>
+      <p style="margin-top:20px;font-size:20px;color:#aaa;">Your Software Starts Here</p>
+   </div>
+</div>
+
+<script>
+const softwareURL = "https://bj-square.github.io/formaxforexbjsquare.github.io/";
+setTimeout(function () {
+    document.getElementById("loader").style.opacity = "0";
+    setTimeout(function () {
+        window.location.href = softwareURL;
+    }, 1000);
+}, 6000);
+</script>
+
+<!-- <script>
+setTimeout(function(){
+   document.getElementById("loader").style.opacity="0";
+   setTimeout(function(){
+      document.getElementById("loader").style.display="none";
+      document.getElementById("app").style.display="flex";
+      document.body.style.overflow="auto";
+   },1000);
+},6000);
+</script> -->
+
+</body>
+</html>
